@@ -1,0 +1,81 @@
+/* Universal Selector */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header */
+header{
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+header h1{
+    font-size: 42px;
+}
+
+header p{
+    font-size: 18px;
+}
+
+/* Section Styling */
+section{
+    padding: 40px;
+}
+
+/* Element Selector */
+h2{
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+/* Class Selector */
+.about{
+    background-color: white;
+}
+
+.skills{
+    background-color: #e0f2fe;
+}
+
+/* Skill Box */
+.skill-box{
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+/* Project Cards */
+.project-card{
+    background-color: white;
+    padding: 20px;
+    margin-top: 15px;
+    border: 2px solid #2563eb;
+    border-radius: 10px;
+}
+
+/* Hover Effect */
+.project-card:hover{
+    background-color: #dbeafe;
+}
+
+/* Footer */
+footer{
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

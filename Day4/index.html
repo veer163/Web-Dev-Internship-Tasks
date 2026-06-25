@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Page</title>
+</head>
+<body>
+
+    <header>
+        <h1>Student Registration Portal</h1>
+        <p>Welcome to the Student Registration Page</p>
+    </header>
+
+    <main>
+
+        <!-- Form Section -->
+        <section>
+            <h2>Student Registration Form</h2>
+
+            <form>
+
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname" required><br><br>
+
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" name="password" required><br><br>
+
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone"><br><br>
+
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob"><br><br>
+
+                <label>Gender:</label><br>
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+                <br><br>
+
+                <label>Skills:</label><br>
+                <input type="checkbox" id="html" name="skills" value="HTML">
+                <label for="html">HTML</label>
+
+                <input type="checkbox" id="css" name="skills" value="CSS">
+                <label for="css">CSS</label>
+
+                <input type="checkbox" id="javascript" name="skills" value="JavaScript">
+                <label for="javascript">JavaScript</label>
+
+                <input type="checkbox" id="php" name="skills" value="PHP">
+                <label for="php">PHP</label>
+                <br><br>
+
+                <label for="city">City:</label><br>
+                <select id="city" name="city">
+                    <option value="">Select City</option>
+                    <option>Rajkot</option>
+                    <option>Ahmedabad</option>
+                    <option>Surat</option>
+                    <option>Vadodara</option>
+                    <option>Jamnagar</option>
+                </select>
+                <br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="5" cols="40"></textarea>
+                <br><br>
+
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+
+        <hr>
+
+        <!-- Table Section -->
+        <section>
+            <h2>Registered Students</h2>
+
+            <table border="1" cellpadding="10" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Course</th>
+                        <th>Email</th>
+                        <th>City</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Aarav Patel</td>
+                        <td>Web Development</td>
+                        <td>aarav@gmail.com</td>
+                        <td>Rajkot</td>
+                    </tr>
+
+                    <tr>
+                        <td>Priya Shah</td>
+                        <td>Python Programming</td>
+                        <td>priya@gmail.com</td>
+                        <td>Ahmedabad</td>
+                    </tr>
+
+                    <tr>
+                        <td>Rahul Mehta</td>
+                        <td>Data Science</td>
+                        <td>rahul@gmail.com</td>
+                        <td>Surat</td>
+                    </tr>
+
+                    <tr>
+                        <td>Neha Joshi</td>
+                        <td>UI/UX Design</td>
+                        <td>neha@gmail.com</td>
+                        <td>Vadodara</td>
+                    </tr>
+
+                    <tr>
+                        <td>Karan Desai</td>
+                        <td>Cyber Security</td>
+                        <td>karan@gmail.com</td>
+                        <td>Jamnagar</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- Media Section -->
+        <section>
+            <h2>Media Section</h2>
+
+            <h3>Image</h3>
+            <img src="https://via.placeholder.com/400x250"
+                 alt="Student Image"
+                 width="400">
+
+            <h3>Audio</h3>
+            <audio controls>
+                <source src="sample-audio.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+
+            <h3>Video</h3>
+            <video width="500" controls>
+                <source src="sample-video.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+        </section>
+
+        <hr>
+
+        <!-- Iframe Section -->
+        <section>
+            <h2>Embedded Content</h2>
+
+            <h3>YouTube Video</h3>
+            <iframe width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/tVzUXW6siu0"
+                    title="YouTube Video"
+                    allowfullscreen>
+            </iframe>
+
+            <h3>Google Map</h3>
+            <iframe
+                src="https://www.google.com/maps?q=Rajkot&output=embed"
+                width="600"
+                height="450"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Student Registration Portal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
