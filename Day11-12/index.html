@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDesktop Clone | Veer Shah Submission</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-[#f4f6f9] text-[#333333] font-sans antialiased overflow-x-hidden">
+
+    <nav class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-md p-4 flex justify-between items-center z-50 shadow-sm transition-all duration-300">
+        <div class="text-xl font-bold tracking-tight text-slate-900">
+            To<span class="text-indigo-600">Desktop</span>
+        </div>
+        
+        <button id="menu-btn" class="md:hidden text-slate-700 text-2xl focus:outline-none cursor-pointer">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul id="nav-menu" class="hidden md:flex space-x-8 font-medium text-slate-600">
+            <li><a href="#hero" class="hover:text-indigo-600 transition-colors">Pricing</a></li>
+            <li><a href="#bento" class="hover:text-indigo-600 transition-colors">Docs</a></li>
+            <li><a href="#faq" class="hover:text-indigo-600 transition-colors">Changelog</a></li>
+            <li><a href="#faq" class="hover:text-indigo-600 transition-colors">Blogs</a></li>
+        </ul>
+        
+        <button class="hidden md:block border border-slate-300 hover:border-slate-800 text-slate-800 px-5 py-2 rounded-lg font-semibold text-sm transition-all duration-200">
+            Login
+        </button>
+    </nav>
+
+    <div id="mobile-drawer" class="hidden fixed inset-0 bg-white z-40 flex flex-col p-6 pt-24 space-y-6 text-center text-lg font-medium">
+        <a href="#hero" class="mobile-link text-slate-800 py-2 border-b border-slate-100">Pricing</a>
+        <a href="#bento" class="mobile-link text-slate-800 py-2 border-b border-slate-100">Docs</a>
+        <a href="#faq" class="mobile-link text-slate-800 py-2 border-b border-slate-100">Changelog</a>
+        <a href="#faq" class="mobile-link text-slate-800 py-2 border-b border-slate-100">Blogs</a>
+        <button class="w-full bg-indigo-600 text-white py-3 rounded-xl font-semibold shadow-md shadow-indigo-200">Login</button>
+    </div>
+
+    <section id="hero" class="pt-32 pb-20 px-6 max-w-6xl mx-auto flex flex-col items-center text-center">
+        <div class="group flex items-center space-x-2 bg-yellow-50 border border-yellow-300 text-yellow-800 px-4 py-1.5 rounded-full text-xs font-semibold shadow-sm hover:shadow-md transition-all duration-300 translate-y-0 hover:-translate-y-1 cursor-pointer">
+            <span class="w-2 h-2 bg-yellow-400 rounded-full animate-pulse"></span>
+            <span>v2.0 Release Live</span>
+            <i class="fa-solid fa-arrow-right text-[10px] transform group-hover:translate-x-1 transition-transform"></i>
+        </div>
+
+        <h1 class="text-4xl md:text-6xl font-bold tracking-tight text-slate-900 mt-6 max-w-3xl leading-tight">
+            How It Works — Step by Step Platform Mechanics
+        </h1>
+        <p class="text-slate-500 text-lg md:text-xl mt-4 max-w-2xl font-light">
+            Build clean native application packages directly straight out of your responsive web app scripts inside a visual deployment configuration manager window.
+        </p>
+
+        <div class="mt-8 flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 w-full sm:w-auto">
+            <button class="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-3.5 rounded-xl font-semibold shadow-lg shadow-indigo-200 transition-all transform hover:-translate-y-0.5 cursor-pointer">
+                Download Now
+            </button>
+            <button class="bg-white border border-slate-200 hover:border-slate-800 text-slate-800 px-8 py-3.5 rounded-xl font-semibold transition-all shadow-sm cursor-pointer">
+                Read Docs
+            </button>
+        </div>
+    </section>
+
+    <section id="bento" class="py-16 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold tracking-tight text-slate-900 mb-2">ToDesktop Handles the Details</h2>
+        <p class="text-slate-500 mb-10 font-light">Explore custom interface layouts rendered natively inside unified web wrappers.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[160px]">
+            <div class="group relative bg-white border border-slate-200 p-6 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between md:row-span-2 overflow-hidden cursor-pointer">
+                <div class="absolute inset-0 bg-gradient-to-br from-indigo-50/0 via-purple-50/0 to-pink-50/0 group-hover:from-indigo-50/40 group-hover:via-purple-50/40 group-hover:to-pink-50/40 transition-all duration-500 z-0"></div>
+                <div class="z-10">
+                    <span class="text-xs font-bold uppercase tracking-wider text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-md">Module 01</span>
+                    <h3 class="text-xl font-bold text-slate-900 mt-3">Native API Bridges</h3>
+                    <p class="text-slate-500 text-sm mt-2 font-light">Access system level hardware alerts, filesystem operations, and runtime execution scripts safely.</p>
+                </div>
+                <div class="flex justify-center mt-4 z-10">
+                    <i class="fa-solid fa-laptop-code text-5xl text-indigo-500/80 group-hover:scale-110 transition-transform duration-300"></i>
+                </div>
+            </div>
+
+            <div class="group relative bg-white border border-slate-200 p-6 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between overflow-hidden cursor-pointer">
+                <div class="absolute inset-0 bg-gradient-to-br from-indigo-50/0 to-cyan-50/0 group-hover:from-indigo-50/40 group-hover:to-cyan-50/40 transition-all duration-500 z-0"></div>
+                <div class="z-10">
+                    <h3 class="text-lg font-bold text-slate-900">Auto Updates System</h3>
+                    <p class="text-slate-500 text-xs mt-1 font-light">Background background synchronization protocols pushing codebase hotfixes seamlessly.</p>
+                </div>
+                <div class="flex justify-end z-10">
+                    <i class="fa-solid fa-cloud-arrow-up text-3xl text-cyan-500/80 group-hover:translate-y-[-2px] transition-transform"></i>
+                </div>
+            </div>
+
+            <div class="group relative bg-white border border-slate-200 p-6 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between overflow-hidden cursor-pointer">
+                <div class="absolute inset-0 bg-gradient-to-br from-purple-50/0 to-pink-50/0 group-hover:from-purple-50/40 group-hover:to-pink-50/40 transition-all duration-500 z-0"></div>
+                <div class="z-10">
+                    <h3 class="text-lg font-bold text-slate-900">Custom Brand Kits</h3>
+                    <p class="text-slate-500 text-xs mt-1 font-light">Configure customized system tray menus, docks icons layouts, and window border behaviors.</p>
+                </div>
+                <div class="flex justify-end z-10">
+                    <i class="fa-solid fa-palette text-3xl text-pink-500/80 group-hover:rotate-12 transition-transform"></i>
+                </div>
+            </div>
+
+            <div class="group relative bg-white border border-slate-200 p-6 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between md:col-span-2 overflow-hidden cursor-pointer">
+                <div class="absolute inset-0 bg-gradient-to-br from-emerald-50/0 to-teal-50/0 group-hover:from-emerald-50/40 group-hover:to-teal-50/40 transition-all duration-500 z-0"></div>
+                <div class="z-10">
+                    <h3 class="text-xl font-bold text-slate-900">Global Application Code Signing Layers</h3>
+                    <p class="text-slate-500 text-sm mt-1 font-light">Automated platform distribution execution logic configuring trusted root credentials certificates preventing downstream platform access security warnings layout rows.</p>
+                </div>
+                <div class="flex justify-between items-center mt-2 z-10">
+                    <span class="text-xs text-emerald-600 bg-emerald-50 font-medium px-2 py-0.5 rounded">Security Production Pass</span>
+                    <i class="fa-solid fa-shield-halved text-2xl text-emerald-500"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-16 px-6 max-w-3xl mx-auto">
+        <h2 class="text-3xl font-bold tracking-tight text-slate-900 text-center mb-10">Frequently Asked Questions</h2>
+        
+        <div class="space-y-4">
+            <div class="faq-item bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm">
+                <button class="faq-toggle w-full p-5 text-left font-semibold text-slate-800 flex justify-between items-center focus:outline-none cursor-pointer">
+                    <span>Is a local platform compiler runtime module setup engine installation tracking required?</span>
+                    <i class="fa-solid fa-chevron-down text-xs text-slate-400 transform transition-transform duration-300"></i>
+                </button>
+                <div class="faq-content hidden p-5 pt-0 text-slate-500 font-light border-t border-slate-50 text-sm leading-relaxed">
+                    No installation tracking parameters required. The cloud container dashboard builds optimized binaries cleanly out of standardized application bundle configurations mapping platform variables directly.
+                </div>
+            </div>
+
+            <div class="faq-item bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm">
+                <button class="faq-toggle w-full p-5 text-left font-semibold text-slate-800 flex justify-between items-center focus:outline-none cursor-pointer">
+                    <span>How do down-stream updates distribute toward deployed native instances maps?</span>
+                    <i class="fa-solid fa-chevron-down text-xs text-slate-400 transform transition-transform duration-300"></i>
+                </button>
+                <div class="faq-content hidden p-5 pt-0 text-slate-500 font-light border-t border-slate-50 text-sm leading-relaxed">
+                    Updates stream asynchronously on startup checking active hashes. Downstream clients install patches directly background over network interfaces.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-400 py-12 px-6 text-center text-sm border-t border-slate-800">
+        <p class="font-medium text-slate-300">ToDesktop Landings Frame Track | Internship Assignment Submission</p>
+        <p class="mt-2 text-slate-500">&copy; 2026 Submission Design Code Tree Architecture by Veer Shah.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
