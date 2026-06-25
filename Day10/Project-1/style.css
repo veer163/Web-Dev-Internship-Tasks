@@ -1,0 +1,232 @@
+/* --- Basic Reset Setup --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333333;
+    overflow-x: hidden; /* Prevents unwanted horizontal scrolling */
+}
+
+/* Global Transition for smooth interactions */
+a, button, .feature-card, img {
+    transition: 0.3s ease;
+}
+
+/* --- Header Navigation --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1a2a3a;
+    padding: 15px 5%;
+    position: relative;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #00d2ff;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+}
+
+.nav-item {
+    color: #b0c4de;
+    text-decoration: none;
+    padding: 8px 16px;
+    font-size: 15px;
+    display: inline-block;
+}
+
+.nav-item:hover {
+    color: #00d2ff;
+    transform: scale(1.05);
+}
+
+#menu-toggle, .menu-icon {
+    display: none; /* Hidden on desktop screens */
+}
+
+/* --- Interactive Buttons --- */
+.btn {
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-main {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 28px;
+    font-size: 16px;
+    border-radius: 30px;
+    margin-top: 15px;
+}
+
+.btn-main:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    background: linear-gradient(135deg, #1a2a3a, #2a4a6a);
+    color: #ffffff;
+    padding: 60px 5%;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero-left, .hero-right {
+    flex: 1;
+}
+
+.alert-tag {
+    background-color: rgba(0, 210, 255, 0.2);
+    color: #00d2ff;
+    padding: 5px 12px;
+    font-size: 12px;
+    border-radius: 15px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.hero-left h1 {
+    font-size: 2.5rem; /* Flexible unit responsive to default browser scaling */
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.hero-left p {
+    color: #d1d9e6;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* --- Images Handling --- */
+.dashboard-window {
+    max-width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 15px 30px rgba(0,0,0,0.3);
+}
+
+.panel-img {
+    width: 100%;
+    height: auto; /* Keeps correct aspect ratio, preventing distortion */
+    display: block;
+}
+
+/* --- Modules Section --- */
+.modules-section {
+    padding: 60px 5%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 28px;
+}
+
+/* Flexible Grid Layout using modern Flexbox wrapped rows */
+.grid-container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 25px;
+}
+
+.feature-card {
+    background-color: #ffffff;
+    flex: 1;
+    min-width: 280px; /* Forces breaking down into a vertical stack when narrow */
+    padding: 30px 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-num {
+    font-size: 32px;
+    font-weight: bold;
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.main-footer {
+    text-align: center;
+    background-color: #1a2a3a;
+    color: #888888;
+    padding: 20px;
+    font-size: 13px;
+}
+
+/* ==========================================================================
+   📱 RESPONSIVE MEDIA QUERIES (The core requirement for Day 10)
+   ========================================================================== */
+
+/* Tablet View (Screens below 900px) */
+@media (max-width: 900px) {
+    .hero-section {
+        flex-direction: column; /* Stack left content over right content */
+        text-align: center;
+    }
+    .hero-left h1 {
+        font-size: 2.2rem;
+    }
+}
+
+/* Mobile View (Screens below 600px) */
+@media (max-width: 600px) {
+    /* Show the hamburger icons instead */
+    .menu-icon {
+        display: block;
+        color: #ffffff;
+        font-size: 24px;
+        cursor: pointer;
+    }
+
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        background-color: #1a2a3a;
+        padding: 10px 0;
+        text-align: center;
+        border-top: 1px solid #2a4a6a;
+    }
+
+    #menu-toggle:checked ~ .nav-menu {
+        display: flex;
+    }
+
+    .nav-item {
+        width: 100%;
+        padding: 12px 0;
+    }
+
+    .hero-left h1 {
+        font-size: 1.8rem;
+    }
+}
