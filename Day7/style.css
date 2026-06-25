@@ -1,0 +1,126 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    padding:20px;
+}
+
+/* Navbar */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:40px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+}
+
+.btn{
+    background:#1d1d1d;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* Hero */
+
+.hero{
+    text-align:center;
+    margin-top:50px;
+}
+
+.hero h1{
+    font-size:90px;
+    font-weight:800;
+}
+
+.categories{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-top:30px;
+}
+
+.categories span{
+    background:#1d1d1d;
+    padding:12px 20px;
+    border-radius:25px;
+}
+
+.categories .active{
+    background:#ff5a1f;
+}
+
+/* Blog Cards */
+
+.blog-container{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin-top:50px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:360px;
+    background:#111;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.content{
+    padding:20px;
+}
+
+.tag{
+    display:inline-block;
+    background:#5a341f;
+    color:#ff8c42;
+    padding:6px 14px;
+    border-radius:20px;
+    margin-bottom:15px;
+}
+
+.content h3{
+    font-size:28px;
+    margin-bottom:15px;
+    line-height:1.3;
+}
+
+.content p{
+    color:#888;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    transition:0.3s;
+}
